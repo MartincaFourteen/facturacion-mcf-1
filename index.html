@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Facturación MCF</title>
+<meta name="theme-color" content="#1f2933">
+<meta name="description" content="Emisión de facturas de Martinca Fourteen, S.L.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Facturas MCF">
+<link rel="stylesheet" href="css/styles.css">
+<script src="config.js"></script>
+<script src="vendor/jszip.min.js" defer></script>
+<script src="vendor/jspdf.umd.min.js" defer></script>
+<script src="vendor/msal-browser.min.js" defer></script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<div id="app" class="bare">
+  <aside class="side">
+    <div class="brand"><span class="mark">MCF</span><div><b>Facturación</b><small>Martinca Fourteen, S.L.</small></div></div>
+    <nav class="nav">
+      <a href="#inicio" data-r="inicio"><i>⌂</i><span>Inicio</span><em class="badge-pend" hidden></em></a>
+      <a href="#facturas" data-r="facturas"><i>▤</i><span>Facturas</span></a>
+      <a href="#clientes" data-r="clientes"><i>◎</i><span>Clientes</span></a>
+      <a href="#programadas" data-r="programadas"><i>◷</i><span>Programadas</span><em class="badge-pend" hidden></em></a>
+      <a href="#ajustes" data-r="ajustes"><i>⚙</i><span>Ajustes</span></a>
+    </nav>
+    <div class="estado" id="estado"></div>
+  </aside>
+  <main id="main"><div class="loading">Cargando…</div></main>
+</div>
+<div id="busy" hidden><div><i class="spin"></i><span>Guardando…</span></div></div>
+<div id="toasts"></div>
+<noscript>Esta aplicación necesita JavaScript.</noscript>
+</body>
+</html>
